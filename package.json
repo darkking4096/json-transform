@@ -1,0 +1,7 @@
+{
+  "name": "core-json-n8n",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gerador de JSON (visão IA) para os fluxos n8n da Core Distribuidora",
+  "engines": { "node": ">=18" }
+}
